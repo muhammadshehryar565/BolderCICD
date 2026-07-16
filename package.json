@@ -1,0 +1,35 @@
+{
+  "name": "playwright-test-automation",
+  "version": "1.0.0",
+  "description": "Playwright test automation project with MCP server integration",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:share": "playwright test tests/Share-transection --project=edge-fullscreen --headed",
+    "test:share:ci": "playwright test tests/Share-transection --project=ci",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "install-browsers": "playwright install",
+    "report": "playwright show-report",
+    "mcp-server": "node mcp-server.js",
+    "mcp-test": "node mcp-test.js",
+    "save-auth": "node scripts/save-auth.js",
+    "save-auth:automated": "node scripts/save-auth-automated.js"
+  },
+  "keywords": [
+    "playwright",
+    "test-automation",
+    "mcp",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "playwright": "^1.56.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  }
+}
